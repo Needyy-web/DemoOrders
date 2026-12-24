@@ -26,12 +26,12 @@ function App() {
                 invoiceAvailable={stage === 'partialOffer'}
             />
             <PayerDetails payer={order.payer}/>
-            <OrderItems items={scenarioItems} />
             <OrderProgress
                 stage={stage}
                 processedCount={scenarioOrder.processedCount}
                 totalCount={scenarioOrder.totalCount}
             />
+            <OrderItems items={scenarioItems} />
             <DemoControls stage={stage} onStageChange={setStage} />
         </main>
     )
